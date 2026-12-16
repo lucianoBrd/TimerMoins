@@ -1,0 +1,15 @@
+{
+  "name": "timermoins",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local PWA reconstruction of TimerPlus",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 4173",
+    "start": "node scripts/serve.mjs public 4173",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist 4173",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

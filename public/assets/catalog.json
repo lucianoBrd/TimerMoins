@@ -1,0 +1,1289 @@
+{
+  "source": {
+    "app": "/Applications/TimerPlus.app/Wrapper/TimerPro.app",
+    "version": "1.8.5",
+    "bundleIdentifier": "com.vgfit.timerplus"
+  },
+  "fonts": [
+    {
+      "name": "BebasBook",
+      "path": "assets/fonts/BebasBook.ttf",
+      "source": "BebasBook.ttf",
+      "sourceSha256": "d04f485c7df454ff6b3eb106f5258a2cd183a6d5a38ac6f21954b2d78d5cc1dc",
+      "sha256": "d04f485c7df454ff6b3eb106f5258a2cd183a6d5a38ac6f21954b2d78d5cc1dc"
+    },
+    {
+      "name": "BebasLight",
+      "path": "assets/fonts/BebasLight.ttf",
+      "source": "BebasLight.ttf",
+      "sourceSha256": "0e6d1cf39fbff1b69a7195fffab8b98a77b3476d31f3c3ddcc6a794faa88a2b1",
+      "sha256": "0e6d1cf39fbff1b69a7195fffab8b98a77b3476d31f3c3ddcc6a794faa88a2b1"
+    },
+    {
+      "name": "BebasRegular",
+      "path": "assets/fonts/BebasRegular.ttf",
+      "source": "BebasRegular.ttf",
+      "sourceSha256": "0100ae7b0828e3ded239a87766c349543733c465a143dbbb78c7a3d70205a4bd",
+      "sha256": "0100ae7b0828e3ded239a87766c349543733c465a143dbbb78c7a3d70205a4bd"
+    },
+    {
+      "name": "BebasThin",
+      "path": "assets/fonts/BebasThin.ttf",
+      "source": "BebasThin.ttf",
+      "sourceSha256": "f4323821a6ecd8deee83b31985114978f20d3e3417c003254ad89483b7e1e406",
+      "sha256": "f4323821a6ecd8deee83b31985114978f20d3e3417c003254ad89483b7e1e406"
+    },
+    {
+      "name": "BebasTimerBold",
+      "path": "assets/fonts/BebasTimerBold.ttf",
+      "source": "BebasTimerBold.ttf",
+      "sourceSha256": "2ed1f80c4642606fb2737f57f7380b6b3cdc8c6744c2c20c0ce7a5f91b78e7cb",
+      "sha256": "2ed1f80c4642606fb2737f57f7380b6b3cdc8c6744c2c20c0ce7a5f91b78e7cb"
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Air Horn",
+      "path": "assets/sounds/Air Horn.wav",
+      "source": "Air Horn.caf",
+      "sourceSha256": "b7fbec448311c4b2ae73889604f8d6939f16aff4f704e101290f76dbf878b865",
+      "sha256": "3badbf83f06997fb8c1720aa7858ae853d1236584c3cf9ea436a6948b5f3a1f6",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Beep",
+      "path": "assets/sounds/Beep.wav",
+      "source": "Beep.caf",
+      "sourceSha256": "4107635c93a113b000b3e9da2f80a1c8a814eb3cc426f0712e06bd5b08e57fc2",
+      "sha256": "bb80867a1a748b60c4902e6e791897bd1425f6d37cae4a3ea37e3b2f03cb79a3",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Bell Gong",
+      "path": "assets/sounds/Bell Gong.wav",
+      "source": "Bell Gong.caf",
+      "sourceSha256": "f2b8824253e60f28f76abe13f0e1ce898ce5bbe5abe483235918827c818ba162",
+      "sha256": "6b6266c67bfd1225c8f1edb1062b11bb5c731428c24db212afecb38fe283ba78",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Boxing Gong",
+      "path": "assets/sounds/Boxing Gong.wav",
+      "source": "Boxing Gong.caf",
+      "sourceSha256": "ad461b4aa8f967cc051c0705095e1e7b54d774102052f8963dfe391ee0673d89",
+      "sha256": "362831f63388a42a1934b971afcc06281d3d0444781abb2055ace1c428977f94",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Censor",
+      "path": "assets/sounds/Censor.wav",
+      "source": "Censor.caf",
+      "sourceSha256": "204603051ca27e5b1c64df74f4031c8dbf2d1d423265e6b20ad37b5b78b765e8",
+      "sha256": "ff9c00dbbe8a14d198318df730418803612814d21233d4eebfa6d0a7b8378caa",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Chinese Gong",
+      "path": "assets/sounds/Chinese Gong.wav",
+      "source": "Chinese Gong.caf",
+      "sourceSha256": "b5e51328716ede5c94bef227f64eb2019ba535b80ffb157a7ef64ff31dca80f4",
+      "sha256": "8419316d0d70ff13693cac5718044f44357772d473ca803c78c0be5e9d81bbaa",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Electromechanical Buzzer",
+      "path": "assets/sounds/Electromechanical Buzzer.wav",
+      "source": "Electromechanical Buzzer.caf",
+      "sourceSha256": "e99776f4744c76038121ef8e382e2a8ca99eeb63c3f69bf5787602aaabd06201",
+      "sha256": "89213e85040cba752f78540c28dd88b05610208f149956659a6d92a831d9b9b5",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Electronic Buzzer",
+      "path": "assets/sounds/Electronic Buzzer.wav",
+      "source": "Electronic Buzzer.caf",
+      "sourceSha256": "401f9aedb7ffbe7c4a8defe918501e5f937f259c09d27f3eba6b3a84e0754b23",
+      "sha256": "d4525999c729fdf9525093cd186599f72f33d6cff95d864233a217ee63ace352",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Gym Whistle",
+      "path": "assets/sounds/Gym Whistle.wav",
+      "source": "Gym Whistle.caf",
+      "sourceSha256": "d57154bb90e4912217189f4481b7a860fcc9bfebe4b11a19911cfa176405a4a5",
+      "sha256": "466e9d54e684226773ac1e4030ba69c745087c502e5b274587e60c7e2b064a2c",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Hockey Buzzer",
+      "path": "assets/sounds/Hockey Buzzer.wav",
+      "source": "Hockey Buzzer.caf",
+      "sourceSha256": "1c83e49cc9264071cfb2a895eb77fa6e677ae9067e1518398fb4ff03c8506dbb",
+      "sha256": "66b6122cb99d18f3f296948680db715ec58425125109414c8a2629538b93c27e",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Referee Whistle Long",
+      "path": "assets/sounds/Referee Whistle Long.wav",
+      "source": "Referee Whistle Long.caf",
+      "sourceSha256": "b5b650768a459b431e0c0b1ace11fe054d35042ef2d3cf235065dff427addc0d",
+      "sha256": "4341f9b6a5ebde72dbb4357c162a2ed9da09f0e2c29df288bb29818a9c64c0f5",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Referee Whistle",
+      "path": "assets/sounds/Referee Whistle.wav",
+      "source": "Referee Whistle.caf",
+      "sourceSha256": "d4862241c3fcc5366bdd15f0b56d93ec114bb893c3a4530d5318807ccbe7dab0",
+      "sha256": "fb1dcaca787cf1f33482b9f406a7488e8bca109f0b66a9aafa51aa8ad15658ec",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Sports Horn",
+      "path": "assets/sounds/Sports Horn.wav",
+      "source": "Sports Horn.caf",
+      "sourceSha256": "788a5da3074c9f32813f1f20803ec160f4c334c26f35dcab97b8555b8b4d19d9",
+      "sha256": "483f2b95773b465851e7b6ef010d3accccd0f16699d51c4aeace9efb35624d1e",
+      "format": "audio/wav"
+    },
+    {
+      "name": "Sports Whistle",
+      "path": "assets/sounds/Sports Whistle.wav",
+      "source": "Sports Whistle.caf",
+      "sourceSha256": "6292401c6973fbd0387f3fe3b35052f40d35ff0cf397e615ef283cbb32e9a837",
+      "sha256": "c2ed429123982cc47dc529984e7626852addef18434e794ed49f0bd406d44694",
+      "format": "audio/wav"
+    },
+    {
+      "name": "tickTock",
+      "path": "assets/sounds/tickTock.wav",
+      "source": "tickTock.wav",
+      "sourceSha256": "b9c8ba3f1a9c5594292733fd2532765b4a3aedd9b633db847a89caaeac17a90d",
+      "sha256": "b9c8ba3f1a9c5594292733fd2532765b4a3aedd9b633db847a89caaeac17a90d",
+      "format": "audio/wav"
+    },
+    {
+      "name": "silence",
+      "path": "assets/sounds/silence.wav",
+      "source": "silence.wav",
+      "sourceSha256": "50464c95b7d43108e8f8fdc1428b643f33211c992b53bd1e19683adda7ba2b88",
+      "sha256": "50464c95b7d43108e8f8fdc1428b643f33211c992b53bd1e19683adda7ba2b88",
+      "format": "audio/wav"
+    }
+  ],
+  "icons": [
+    {
+      "name": "AppIcon60x60@2x",
+      "path": "assets/icons/AppIcon60x60@2x.png",
+      "source": "AppIcon60x60@2x.png",
+      "sourceSha256": "1b21bf21411ab1ad27b12c8f9a13dda1af8d8c78dc570cc264c5dc86c65c96d4",
+      "sha256": "2d25d1da83248f17357213fdb1b095e32f7dfd2d9f3fcda5301596efe69536af"
+    },
+    {
+      "name": "AppIcon76x76@2x~ipad",
+      "path": "assets/icons/AppIcon76x76@2x~ipad.png",
+      "source": "AppIcon76x76@2x~ipad.png",
+      "sourceSha256": "b16ecf611c2d4c1152c57d81bfdfa2fcfb2e78641f2948ee9d5ec24ab37cd640",
+      "sha256": "b6a4899b1ea27fd99a000d83bebd38ff08c525e51abc336643c386de8a98c86c"
+    },
+    {
+      "name": "AppIcon76x76@2x~ipad",
+      "path": "assets/icons/icon-192.png",
+      "source": "AppIcon76x76@2x~ipad.png",
+      "sourceSha256": "b16ecf611c2d4c1152c57d81bfdfa2fcfb2e78641f2948ee9d5ec24ab37cd640",
+      "sha256": "94951821958503fa2be216227711a821f51959f2329d3afd3003e33a098ea1c6",
+      "size": "192x192"
+    },
+    {
+      "name": "AppIcon76x76@2x~ipad",
+      "path": "assets/icons/icon-512.png",
+      "source": "AppIcon76x76@2x~ipad.png",
+      "sourceSha256": "b16ecf611c2d4c1152c57d81bfdfa2fcfb2e78641f2948ee9d5ec24ab37cd640",
+      "sha256": "d5f9751e75dd9d2d778dfb3b4752300bc52567d7f696cba7a529235686093ddf",
+      "size": "512x512"
+    }
+  ],
+  "assetCatalog": {
+    "source": "Assets.car",
+    "sha256": "b068fb3a7ace1ccc3e8c75237e0af38a2d735c4f014bc06ed0bf7ce6e50ec15d",
+    "inventoryCount": 123,
+    "assets": [
+      {
+        "Name": "AppIcon",
+        "AssetType": "Icon Image",
+        "RenditionName": "Icon-App-20x20@2x.png",
+        "Scale": 2,
+        "PixelWidth": 40,
+        "PixelHeight": 40,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "AppIcon",
+        "AssetType": "Icon Image",
+        "RenditionName": "Icon-App-29x29@2x.png",
+        "Scale": 2,
+        "PixelWidth": 58,
+        "PixelHeight": 58,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "AppIcon",
+        "AssetType": "Icon Image",
+        "RenditionName": "Icon-App-40x40@2x.png",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "AppIcon",
+        "AssetType": "Icon Image",
+        "RenditionName": "Icon-App-76x76@2x.png",
+        "Scale": 2,
+        "PixelWidth": 152,
+        "PixelHeight": 152,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "AppIcon",
+        "AssetType": "Icon Image",
+        "RenditionName": "Icon-App-83.5x83.5@2x.png",
+        "Scale": 2,
+        "PixelWidth": 167,
+        "PixelHeight": 167,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "More",
+        "AssetType": "Image",
+        "RenditionName": "more.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "MorePressed",
+        "AssetType": "Image",
+        "RenditionName": "morePressed.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "PauseButton",
+        "AssetType": "Image",
+        "RenditionName": "stop.pdf",
+        "Scale": 2,
+        "PixelWidth": 54,
+        "PixelHeight": 54,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "PlayLandscape",
+        "AssetType": "Image",
+        "RenditionName": "play3.pdf",
+        "Scale": 2,
+        "PixelWidth": 120,
+        "PixelHeight": 120,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "Rounds",
+        "AssetType": "Image",
+        "RenditionName": "rounds.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "RoundsPressed",
+        "AssetType": "Image",
+        "RenditionName": "roundsPressed.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "Stopwatch",
+        "AssetType": "Image",
+        "RenditionName": "stopWatch.pdf",
+        "Scale": 2,
+        "PixelWidth": 52,
+        "PixelHeight": 52,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "StopwatchPressed",
+        "AssetType": "Image",
+        "RenditionName": "stopWatchPressed.pdf",
+        "Scale": 2,
+        "PixelWidth": 52,
+        "PixelHeight": 52,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "Tabata",
+        "AssetType": "Image",
+        "RenditionName": "icTabata.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 54,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "TabataPressed",
+        "AssetType": "Image",
+        "RenditionName": "icTabataPressed.pdf",
+        "Scale": 2,
+        "PixelWidth": 57,
+        "PixelHeight": 64,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "arrow",
+        "AssetType": "Image",
+        "RenditionName": "loading3.pdf",
+        "Scale": 2,
+        "PixelWidth": 86,
+        "PixelHeight": 140,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "arrowNext",
+        "AssetType": "Image",
+        "RenditionName": "arrowNext.pdf",
+        "Scale": 2,
+        "PixelWidth": 20,
+        "PixelHeight": 34,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "checkNormal",
+        "AssetType": "Image",
+        "RenditionName": "checkNormal.pdf",
+        "Scale": 2,
+        "PixelWidth": 56,
+        "PixelHeight": 56,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "checkSelect",
+        "AssetType": "Image",
+        "RenditionName": "checkSelect.pdf",
+        "Scale": 2,
+        "PixelWidth": 56,
+        "PixelHeight": 56,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "checkSelectGreen",
+        "AssetType": "Image",
+        "RenditionName": "checkSelectGreen.pdf",
+        "Scale": 2,
+        "PixelWidth": 40,
+        "PixelHeight": 30,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "clock2",
+        "AssetType": "Image",
+        "RenditionName": "clock2.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "facebook",
+        "AssetType": "Image",
+        "RenditionName": "fb.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "femaleFitnessIcon",
+        "AssetType": "Image",
+        "RenditionName": "femaleFitnessIcon.png",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "fitnessBodybuildingIcon",
+        "AssetType": "Image",
+        "RenditionName": "fitnessBodybuildingIcon.jpg",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "handle",
+        "AssetType": "Image",
+        "RenditionName": "handle.pdf",
+        "Scale": 2,
+        "PixelWidth": 68,
+        "PixelHeight": 68,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "handleVolume",
+        "AssetType": "Image",
+        "RenditionName": "handleVolume.pdf",
+        "Scale": 2,
+        "PixelWidth": 60,
+        "PixelHeight": 60,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "icAddNewTimer",
+        "AssetType": "Image",
+        "RenditionName": "icAddNewTimer.pdf",
+        "Scale": 2,
+        "PixelWidth": 54,
+        "PixelHeight": 64,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "icMyWorks",
+        "AssetType": "Image",
+        "RenditionName": "icMyWorks.pdf",
+        "Scale": 2,
+        "PixelWidth": 54,
+        "PixelHeight": 60,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "icSoundNormal",
+        "AssetType": "Image",
+        "RenditionName": "icSoundNormal.pdf",
+        "Scale": 2,
+        "PixelWidth": 28,
+        "PixelHeight": 44,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "icSoundSelect",
+        "AssetType": "Image",
+        "RenditionName": "icSoudSelect.pdf",
+        "Scale": 2,
+        "PixelWidth": 28,
+        "PixelHeight": 44,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "icVolumeMax",
+        "AssetType": "Image",
+        "RenditionName": "icVolumeMax.pdf",
+        "Scale": 2,
+        "PixelWidth": 54,
+        "PixelHeight": 44,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "icVolumeMin",
+        "AssetType": "Image",
+        "RenditionName": "icVolumeMin.pdf",
+        "Scale": 2,
+        "PixelWidth": 44,
+        "PixelHeight": 40,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "instagram",
+        "AssetType": "Image",
+        "RenditionName": "ins.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "logo",
+        "AssetType": "Image",
+        "RenditionName": "logo@2x.png",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "mail",
+        "AssetType": "Image",
+        "RenditionName": "mail.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "off",
+        "AssetType": "Image",
+        "RenditionName": "off.pdf",
+        "Scale": 2,
+        "PixelWidth": 120,
+        "PixelHeight": 80,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "on",
+        "AssetType": "Image",
+        "RenditionName": "on.pdf",
+        "Scale": 2,
+        "PixelWidth": 120,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_check_selected",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_check_selected.png",
+        "Scale": 1,
+        "PixelWidth": 81,
+        "PixelHeight": 81,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_check_unselected",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_check_unselected.png",
+        "Scale": 1,
+        "PixelWidth": 81,
+        "PixelHeight": 81,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "onboarding_icon_boxing",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_boxing.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_coach",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_coach.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_female",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_female.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_fitness",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_fitness.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_gym",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_gym.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_hiit",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_hiit.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_hiit_activity",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_hiit_activity.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_home",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_home.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_male",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_male.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_other",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_other.pdf",
+        "Scale": 1,
+        "PixelWidth": 32,
+        "PixelHeight": 33,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_other",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_other.pdf",
+        "Scale": 2,
+        "PixelWidth": 64,
+        "PixelHeight": 66,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_other_timer",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_other_timer.pdf",
+        "Scale": 1,
+        "PixelWidth": 32,
+        "PixelHeight": 33,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_other_timer",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_other_timer.pdf",
+        "Scale": 2,
+        "PixelWidth": 64,
+        "PixelHeight": 66,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_prefer_not",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_prefer_not.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_round",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_round.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_running",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_running.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_stopwatch",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_stopwatch.pdf",
+        "Scale": 1,
+        "PixelWidth": 32,
+        "PixelHeight": 33,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_stopwatch",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_stopwatch.pdf",
+        "Scale": 2,
+        "PixelWidth": 64,
+        "PixelHeight": 66,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_strength",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_strength.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_tabata",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_icon_tabata.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_radio_selected",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_radio_selected.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_radio_unselected",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_radio_unselected.png",
+        "Scale": 1,
+        "PixelWidth": 84,
+        "PixelHeight": 84,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "onboarding_welcome_hero",
+        "AssetType": "Image",
+        "RenditionName": "onboarding_welcome_hero.png",
+        "Scale": 1,
+        "PixelWidth": 1122,
+        "PixelHeight": 1402,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "pauseLandscape",
+        "AssetType": "Image",
+        "RenditionName": "pauseLandscape.pdf",
+        "Scale": 2,
+        "PixelWidth": 120,
+        "PixelHeight": 120,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "paywall_app_icon",
+        "AssetType": "Image",
+        "RenditionName": "app_icon.png",
+        "Scale": 2,
+        "PixelWidth": 512,
+        "PixelHeight": 512,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_hero_glow",
+        "AssetType": "Image",
+        "RenditionName": "glow.svg",
+        "Scale": 1,
+        "PixelWidth": 390,
+        "PixelHeight": 390,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_hero_glow",
+        "AssetType": "Image",
+        "RenditionName": "glow.svg",
+        "Scale": 2,
+        "PixelWidth": 780,
+        "PixelHeight": 780,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_signature",
+        "AssetType": "Image",
+        "RenditionName": "signature.svg",
+        "Scale": 1,
+        "PixelWidth": 182,
+        "PixelHeight": 44,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_signature",
+        "AssetType": "Image",
+        "RenditionName": "signature.svg",
+        "Scale": 2,
+        "PixelWidth": 364,
+        "PixelHeight": 88,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_stamp_mark",
+        "AssetType": "Image",
+        "RenditionName": "stamp_mark.svg",
+        "Scale": 1,
+        "PixelWidth": 49,
+        "PixelHeight": 43,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "paywall_stamp_mark",
+        "AssetType": "Image",
+        "RenditionName": "stamp_mark.svg",
+        "Scale": 2,
+        "PixelWidth": 98,
+        "PixelHeight": 86,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "paywall_stamp_ring",
+        "AssetType": "Image",
+        "RenditionName": "stamp_ring.svg",
+        "Scale": 1,
+        "PixelWidth": 75,
+        "PixelHeight": 75,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "paywall_stamp_ring",
+        "AssetType": "Image",
+        "RenditionName": "stamp_ring.svg",
+        "Scale": 2,
+        "PixelWidth": 150,
+        "PixelHeight": 150,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "paywall_star",
+        "AssetType": "Image",
+        "RenditionName": "Vector.pdf",
+        "Scale": 1,
+        "PixelWidth": 59,
+        "PixelHeight": 59,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "paywall_star",
+        "AssetType": "Image",
+        "RenditionName": "Vector.pdf",
+        "Scale": 2,
+        "PixelWidth": 119,
+        "PixelHeight": 119,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "playPortrait",
+        "AssetType": "Image",
+        "RenditionName": "playPortrait.pdf",
+        "Scale": 2,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "proFitIcon",
+        "AssetType": "Image",
+        "RenditionName": "proFitIcon.png",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "rateUs",
+        "AssetType": "Image",
+        "RenditionName": "icMore1.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "replay1",
+        "AssetType": "Image",
+        "RenditionName": "replay1 (1).pdf",
+        "Scale": 2,
+        "PixelWidth": 128,
+        "PixelHeight": 128,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "resetLandscape",
+        "AssetType": "Image",
+        "RenditionName": "replay4.pdf",
+        "Scale": 2,
+        "PixelWidth": 120,
+        "PixelHeight": 120,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "selectedColor",
+        "AssetType": "Image",
+        "RenditionName": "selectedColor.pdf",
+        "Scale": 2,
+        "PixelWidth": 40,
+        "PixelHeight": 30,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "sendFeed",
+        "AssetType": "Image",
+        "RenditionName": "icMore2.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "shareApp",
+        "AssetType": "Image",
+        "RenditionName": "shareApp.pdf",
+        "Scale": 2,
+        "PixelWidth": 300,
+        "PixelHeight": 300,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "slidelVolumeBot",
+        "AssetType": "Image",
+        "RenditionName": "slidelVolumeBot.pdf",
+        "Scale": 2,
+        "PixelWidth": 568,
+        "PixelHeight": 2,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "slidelVolumeTop",
+        "AssetType": "Image",
+        "RenditionName": "slidelVolumeTop.pdf",
+        "Scale": 2,
+        "PixelWidth": 188,
+        "PixelHeight": 2,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "splash",
+        "AssetType": "Image",
+        "RenditionName": "splash.png",
+        "Scale": 1,
+        "PixelWidth": 1536,
+        "PixelHeight": 2048,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "tellFriend",
+        "AssetType": "Image",
+        "RenditionName": "icMore3.pdf",
+        "Scale": 2,
+        "PixelWidth": 90,
+        "PixelHeight": 90,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "tool5",
+        "AssetType": "Image",
+        "RenditionName": "tool5.pdf",
+        "Scale": 2,
+        "PixelWidth": 48,
+        "PixelHeight": 48,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "twitter",
+        "AssetType": "Image",
+        "RenditionName": "tv.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "vgfitLink",
+        "AssetType": "Image",
+        "RenditionName": "vgfitLink.png",
+        "Scale": 1,
+        "PixelWidth": 730,
+        "PixelHeight": 150,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "waterReminder",
+        "AssetType": "Image",
+        "RenditionName": "waterReminder.jpg",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "web",
+        "AssetType": "Image",
+        "RenditionName": "web.pdf",
+        "Scale": 2,
+        "PixelWidth": 80,
+        "PixelHeight": 80,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "weightLoss",
+        "AssetType": "Image",
+        "RenditionName": "weightLoss.png",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "yogaIcon",
+        "AssetType": "Image",
+        "RenditionName": "yogaIcon.png",
+        "Scale": 1,
+        "PixelWidth": 200,
+        "PixelHeight": 200,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "AppIcon",
+        "AssetType": "MultiSized Image",
+        "Scale": 1
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 186,
+        "PixelHeight": 134,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 174,
+        "PixelHeight": 174,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 174,
+        "PixelHeight": 174,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 174,
+        "PixelHeight": 174,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 174,
+        "PixelHeight": 174,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 216,
+        "PixelHeight": 148,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.0-gamut0",
+        "Scale": 1,
+        "PixelWidth": 182,
+        "PixelHeight": 132,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.1-gamut0",
+        "Scale": 1,
+        "PixelWidth": 206,
+        "PixelHeight": 140,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.1-gamut0",
+        "Scale": 1,
+        "PixelWidth": 196,
+        "PixelHeight": 146,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-1.0.1-gamut1",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-1.0.1-gamut1",
+        "Scale": 1,
+        "PixelWidth": 170,
+        "PixelHeight": 88,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 368,
+        "PixelHeight": 212,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 304,
+        "PixelHeight": 226,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 248,
+        "PixelHeight": 166,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 380,
+        "PixelHeight": 182,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.1-gamut0",
+        "Scale": 2,
+        "PixelWidth": 284,
+        "PixelHeight": 154,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.1-gamut0",
+        "Scale": 2,
+        "PixelWidth": 246,
+        "PixelHeight": 246,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.1-gamut0",
+        "Scale": 2,
+        "PixelWidth": 276,
+        "PixelHeight": 172,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.0.1-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.0.1-gamut0",
+        "Scale": 2,
+        "PixelWidth": 792,
+        "PixelHeight": 218,
+        "ColorModel": "Monochrome"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.1.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.1.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 324,
+        "PixelHeight": 170,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "ZZZZPackedAsset-2.1.0-gamut0",
+        "AssetType": "PackedImage",
+        "RenditionName": "ZZZZPackedAsset-2.1.0-gamut0",
+        "Scale": 2,
+        "PixelWidth": 144,
+        "PixelHeight": 126,
+        "ColorModel": "RGB"
+      },
+      {
+        "Name": "onboarding_icon_other",
+        "AssetType": "Vector",
+        "RenditionName": "onboarding_icon_other.pdf",
+        "Scale": 1
+      },
+      {
+        "Name": "onboarding_icon_other_timer",
+        "AssetType": "Vector",
+        "RenditionName": "onboarding_icon_other_timer.pdf",
+        "Scale": 1
+      },
+      {
+        "Name": "onboarding_icon_stopwatch",
+        "AssetType": "Vector",
+        "RenditionName": "onboarding_icon_stopwatch.pdf",
+        "Scale": 1
+      },
+      {
+        "Name": "paywall_hero_glow",
+        "AssetType": "Vector",
+        "RenditionName": "glow.svg",
+        "Scale": 1
+      },
+      {
+        "Name": "paywall_signature",
+        "AssetType": "Vector",
+        "RenditionName": "signature.svg",
+        "Scale": 1
+      },
+      {
+        "Name": "paywall_stamp_mark",
+        "AssetType": "Vector",
+        "RenditionName": "stamp_mark.svg",
+        "Scale": 1
+      },
+      {
+        "Name": "paywall_stamp_ring",
+        "AssetType": "Vector",
+        "RenditionName": "stamp_ring.svg",
+        "Scale": 1
+      },
+      {
+        "Name": "paywall_star",
+        "AssetType": "Vector",
+        "RenditionName": "Vector.pdf",
+        "Scale": 1
+      }
+    ]
+  },
+  "limitations": [
+    "Assets are copied for this local reconstruction; their original ownership is unchanged.",
+    "The installed assetutil supports inventory, not image export. Assets.car images are inventoried but not extracted.",
+    "No named Color assets were present in the catalog inventory. Runtime phase colors must be established separately.",
+    "PWA icons at 192 and 512 px are resized from the supplied 152 px application icon."
+  ]
+}
